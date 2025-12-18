@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+</head>
+<body>
+
+<center>
+<h2>🌟 Feedback Form 🌟</h2>
+<hr>
+
+<form>
+    <!-- Personal Info -->
+    <table>
+        <tr>
+            <td><label>Name:</label></td>
+            <td><input type="text" name="name" placeholder="Enter your name" required></td>
+        </tr>
+        <tr>
+            <td><label>Email:</label></td>
+            <td><input type="email" name="email" placeholder="Enter your email" required></td>
+        </tr>
+    </table>
+    <br>
+
+    <!-- Satisfaction Rating -->
+    <label style="font-weight:bold;">How satisfied are you? 😊</label><br>
+    <input type="radio" name="rating" id="excellent"> <label for="excellent">Excellent 🌟</label><br>
+    <input type="radio" name="rating" id="good"> <label for="good">Good 🙂</label><br>
+    <input type="radio" name="rating" id="average"> <label for="average">Average 😐</label><br>
+    <input type="radio" name="rating" id="bad"> <label for="bad">Bad 😞</label><br><br>
+
+    <!-- Suggestions -->
+    <label style="font-weight:bold;">What can we improve? 💡</label><br>
+    <input type="checkbox" name="improve" value="Service"> Service<br>
+    <input type="checkbox" name="improve" value="Support"> Support<br>
+    <input type="checkbox" name="improve" value="Website"> Website<br>
+    <input type="checkbox" name="improve" value="Other"> Other<br><br>
+
+    <!-- Feedback Text -->
+    <label style="font-weight:bold;">Your Feedback ✍️</label><br>
+    <textarea rows="6" cols="50" placeholder="Write your feedback here..."></textarea><br><br>
+
+    <input type="submit" value="Submit Feedback">
+</form>
+
+<br><hr><br>
+
+<!-- Footer with Feedback Icon -->
+<footer>
+    <img src="https://cdn-icons-png.flaticon.com/128/5843/5843286.png" alt="Feedback Icon" width="40"><br>
+    <b>Send Us Your Feedback 💬</b>
+</footer>
+</center>
+
+</body>
+</html>
